@@ -1,12 +1,7 @@
-# Hi there, I'm C2H4 👋
+# Hi, I'm C2H4 👋
 
-🎓 I'm a Computer Science student at the **National University of Singapore (NUS)**.
+I study computer science at the National University of Singapore. I build [CodeYX](https://github.com/EthyleneC2H4/CodeYX), a terminal coding agent, and [AgentLens](https://github.com/EthyleneC2H4/agent-lens), a tool for testing changes to AI agents.
 
-🔭 I'm currently working on [cancer gene prediction with Graph Neural Networks](https://github.com/EthyleneC2H4/NUS-Capstone) and exploring [V2X cooperative perception](https://github.com/EthyleneC2H4/V2XCooperative-Perception) for autonomous vehicles.
+**When should a change fail CI?** I introduced the same regression in two demo pull requests. In [observe mode](https://github.com/EthyleneC2H4/agent-lens/pull/1#issuecomment-5421281745), AgentLens reports it and lets the check pass. In [block mode](https://github.com/EthyleneC2H4/agent-lens/pull/2#issuecomment-5421282730), it fails the check.
 
-🌱 I'm interested in artificial intelligence, graph learning, autonomous systems, and software engineering.
-
-🛠️ I mainly work with Python, PyTorch, Java, and Linux. I also enjoy building practical projects such as [CodeYX](https://github.com/EthyleneC2H4/CodeYX) and [OnCall](https://github.com/EthyleneC2H4/OnCall).
-
-👯 I'm open to collaborating on AI/ML research and intelligent systems.
-
+I also use graph neural networks to study [cancer gene rankings](https://github.com/EthyleneC2H4/HeteroDriverGNN) and write [Lean proofs](https://github.com/EthyleneC2H4/opengoat-proofs) with notes in English and Chinese.
